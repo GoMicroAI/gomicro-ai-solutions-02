@@ -9,3 +9,15 @@
   only on the server and is not included here.
 - Only files used by pages linked from the site are included. Unlinked pages,
   old builds and the subdomain apps are left out.
+
+## Edits made after the snapshot
+
+Repeat these in the original source project.
+
+1. Homepage banner: "Rejection Risk" changed to "Rejections".
+2. Homepage: the High-Precision AI / Customization / Adaptation section moved
+   below the Growers & Packhouses / Retail & DCs / AI in a Box section.
+
+Not published to gomicro.ai as of this commit. The homepage script was copied to
+`assets/routes-20261230a.js` and mapped in `index.html` so that browsers with the
+old script cached load the new one.
