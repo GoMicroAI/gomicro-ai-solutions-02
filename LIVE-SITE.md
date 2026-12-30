@@ -28,5 +28,11 @@ Edits 1-2 were published to gomicro.ai on 30 December 2026.
 
 Edits 3-4 were published to gomicro.ai on 30 December 2026.
 
-The homepage script is copied to `assets/routes-20261230b.js` and mapped in
+5. Homepage: the Growers & Packhouses / Retail & DCs / AI in a Box titles are now
+   white-outlined buttons matching the banner buttons (`btn btn-primary
+   btn-outline-only`), with each card's icon inside.
+
+Edit 5 is not published as of this commit.
+
+The homepage script is copied to `assets/routes-20261230c.js` and mapped in
 `index.html` so that browsers with an older script cached load the new one.
