@@ -18,6 +18,15 @@ Repeat these in the original source project.
 2. Homepage: the High-Precision AI / Customization / Adaptation section moved
    below the Growers & Packhouses / Retail & DCs / AI in a Box section.
 
-Published to gomicro.ai on 30 December 2026. The homepage script was copied to
-`assets/routes-20261230a.js` and mapped in `index.html` so that browsers with the
-old script cached load the new one.
+Edits 1-2 were published to gomicro.ai on 30 December 2026.
+
+3. Homepage: full-width grey line (1px, #6b7280) above the Growers & Packhouses /
+   Retail & DCs / AI in a Box section, and a "Solutions" heading in it.
+4. Homepage: the same line above the High-Precision AI / Customization /
+   Adaptation section, a "What's Different" heading, and the black background
+   with light text. Card titles in both sections are now h3.
+
+Edits 3-4 are not published as of this commit.
+
+The homepage script is copied to `assets/routes-20261230b.js` and mapped in
+`index.html` so that browsers with an older script cached load the new one.
