@@ -18,6 +18,6 @@ Repeat these in the original source project.
 2. Homepage: the High-Precision AI / Customization / Adaptation section moved
    below the Growers & Packhouses / Retail & DCs / AI in a Box section.
 
-Not published to gomicro.ai as of this commit. The homepage script was copied to
+Published to gomicro.ai on 30 December 2026. The homepage script was copied to
 `assets/routes-20261230a.js` and mapped in `index.html` so that browsers with the
 old script cached load the new one.
