@@ -26,7 +26,7 @@ Edits 1-2 were published to gomicro.ai on 30 December 2026.
    Adaptation section, a "What's Different" heading, and the black background
    with light text. Card titles in both sections are now h3.
 
-Edits 3-4 are not published as of this commit.
+Edits 3-4 were published to gomicro.ai on 30 December 2026.
 
 The homepage script is copied to `assets/routes-20261230b.js` and mapped in
 `index.html` so that browsers with an older script cached load the new one.
