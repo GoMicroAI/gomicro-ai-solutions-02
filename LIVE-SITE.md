@@ -40,5 +40,14 @@ Edit 5 was published to gomicro.ai on 30 December 2026.
 
 Edit 6 was published to gomicro.ai on 30 December 2026.
 
-The homepage script is copied to `assets/routes-20261230d.js` and mapped in
-`index.html` so that browsers with an older script cached load the new one.
+7. Homepage: "What's Different" renamed "The GoMicro Difference", with the line "We
+   make the toughest AI assessment problems solvable, affordable and scalable."
+   and an "Explore Our Technology" button to /technology.
+8. Technology page: new "High-Precision AI" block above Patented Illumination /
+   Adjustable AI / Synthetic Data / Deploy & Scale, with a button to /ai-qc-models.
+
+Edits 7-8 are not published as of this commit.
+
+The edited page scripts are copied to `assets/routes-20261230e.js` (homepage) and
+`assets/technology-20261230a.js`, and mapped in `index.html` and
+`technology/index.html` so that browsers with older scripts cached load the new ones.
