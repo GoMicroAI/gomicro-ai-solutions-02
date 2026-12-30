@@ -49,6 +49,16 @@ Edit 6 was published to gomicro.ai on 30 December 2026.
 
 Edits 7-8 were published to gomicro.ai on 30 December 2026.
 
-The edited page scripts are copied to `assets/routes-20261230e.js` (homepage) and
+9. Homepage Solutions section: centred heading "Solutions for Every Quality
+   Challenge" with the line "AI-powered quality assessment, shelf-life prediction,
+   cleaning and sorting."; images have rounded corners (1.5rem); the thin line under
+   each image is removed; captions are centred. Buttons and captions now read:
+   Growers & Packhouses / "Assess. Clean. Sort."; Retail & Distribution Centres /
+   "Quality and shelf life."; Equipment Manufacturers / "AI in a Box." Images,
+   links and button style are unchanged.
+
+Edit 9 is not published as of this commit.
+
+The edited page scripts are copied to `assets/routes-20261230f.js` (homepage) and
 `assets/technology-20261230a.js`, and mapped in `index.html` and
 `technology/index.html` so that browsers with older scripts cached load the new ones.
