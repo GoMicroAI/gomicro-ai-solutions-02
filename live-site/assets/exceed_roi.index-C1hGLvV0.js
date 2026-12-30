@@ -1,0 +1,1 @@
+import{j as e}from"./index-DMGFl1Go.js";function o(){return e.jsx("iframe",{src:"/exceed_roi/savings_simulator.html",title:"GoMicro Exceed Savings Simulator",style:{width:"100vw",height:"100vh",border:0,display:"block"}})}export{o as component};

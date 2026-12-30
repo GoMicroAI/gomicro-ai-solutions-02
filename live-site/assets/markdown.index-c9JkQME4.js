@@ -1,0 +1,1 @@
+import{j as r}from"./index-DMGFl1Go.js";function o(){return r.jsx("iframe",{src:"/markdown/strawberry.html",title:"Markdown Calculator",style:{width:"100vw",height:"100vh",border:0,display:"block"}})}export{o as component};

@@ -1,0 +1,17 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Removed pages: send old links to their replacements (before the file check,
+  # so this works even if the old folders are still on the server)
+  RewriteRule ^about/?$ /team/ [R=301,L]
+  RewriteRule ^how-it-works/?$ / [R=301,L]
+
+  # Serve existing files and directories as-is
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # SPA fallback for client-side routes
+  RewriteRule ^ index.html [L]
+</IfModule>

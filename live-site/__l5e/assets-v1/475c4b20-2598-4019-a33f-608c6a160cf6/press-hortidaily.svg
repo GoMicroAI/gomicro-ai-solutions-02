@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" role="img" aria-label="HortiDaily">
+  <!-- Mountain peaks above the right portion -->
+  <path d="M 165 22 L 188 8 L 210 24 L 232 7 L 254 22 L 280 9" stroke="#3FB6E6" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- horti -->
+  <text x="6" y="68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="52" font-weight="300" fill="#3FB6E6" letter-spacing="-1">horti</text>
+  <!-- Two leaves between -->
+  <path d="M 130 36 C 150 30, 152 60, 138 70 C 130 60, 128 46, 130 36 Z" fill="#9DCB3B"/>
+  <path d="M 152 32 C 172 30, 170 62, 156 70 C 148 60, 148 44, 152 32 Z" fill="#3FB6E6"/>
+  <!-- daily -->
+  <text x="172" y="68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="52" font-weight="300" fill="#9DCB3B" letter-spacing="-1">daily</text>
+  <!-- Green wave underline beneath horti -->
+  <path d="M 6 84 Q 50 74 95 82 Q 130 88 158 82" stroke="#9DCB3B" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
