@@ -30,9 +30,10 @@ Edits 3-4 were published to gomicro.ai on 30 December 2026.
 
 5. Homepage: the Growers & Packhouses / Retail & DCs / AI in a Box titles are now
    white-outlined buttons matching the banner buttons (`btn btn-primary
-   btn-outline-only`), with each card's icon inside.
+   btn-outline-only`), with each card's icon inside. The round arrows below these
+   three cards are removed.
 
-Edit 5 is not published as of this commit.
+Edit 5 was published to gomicro.ai on 30 December 2026.
 
 The homepage script is copied to `assets/routes-20261230c.js` and mapped in
 `index.html` so that browsers with an older script cached load the new one.
