@@ -43,10 +43,11 @@ Edit 6 was published to gomicro.ai on 30 December 2026.
 7. Homepage: "What's Different" renamed "The GoMicro Difference", with the line "We
    make the toughest AI assessment problems solvable, affordable and scalable."
    and an "Explore Our Technology" button to /technology.
+   The High-Precision AI / Customization / Adaptation cards are removed.
 8. Technology page: new "High-Precision AI" block above Patented Illumination /
    Adjustable AI / Synthetic Data / Deploy & Scale, with a button to /ai-qc-models.
 
-Edits 7-8 are not published as of this commit.
+Edits 7-8 were published to gomicro.ai on 30 December 2026.
 
 The edited page scripts are copied to `assets/routes-20261230e.js` (homepage) and
 `assets/technology-20261230a.js`, and mapped in `index.html` and
