@@ -35,5 +35,10 @@ Edits 3-4 were published to gomicro.ai on 30 December 2026.
 
 Edit 5 was published to gomicro.ai on 30 December 2026.
 
-The homepage script is copied to `assets/routes-20261230c.js` and mapped in
+6. Homepage: those three buttons are the full width of the image above them and
+   all the same height (3.5rem).
+
+Edit 6 is not published as of this commit.
+
+The homepage script is copied to `assets/routes-20261230d.js` and mapped in
 `index.html` so that browsers with an older script cached load the new one.
