@@ -75,12 +75,11 @@ Edits 9-11 were published to gomicro.ai on 31 December 2026 (UTC).
    - Card images are square at all sizes. Each card has a title above its button and
      no caption below: "Stop rejections before they ship", "Know how many days are
      left", "Build quality control into your machines". Buttons are unchanged.
-   - New light "Proven in the Field" section between the cards and The GoMicro
-     Difference: 24 organisations, 8 countries, 15 commodities, 1 day shelf-life
-     accuracy; the first sentence of the PM Fresh testimonial; and "Test it before you
-     buy it" with an "Ask About a 15-Day Trial" button to /contact.
+   - New light section (no heading) between the cards and The GoMicro Difference: the
+     first sentence of the PM Fresh testimonial, and "Test it before you buy it" with an
+     "Ask About a 15-Day Trial" button to /contact.
 
-Edit 12 is not published as of this commit.
+Edit 12 was published to gomicro.ai on 31 December 2026 (UTC).
 
 The edited page scripts are copied to `assets/routes-20261231g.js` (homepage) and
 `assets/technology-20261230a.js`, and mapped in `index.html` and
