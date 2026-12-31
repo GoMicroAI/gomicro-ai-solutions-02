@@ -89,7 +89,7 @@ Edit 12 was published to gomicro.ai on 31 December 2026 (UTC).
    with the high-speed unit photo from the Industrial QC page, a short paragraph and an
    "Explore Industrial QC" button to /industrial-qc.
 
-Edits 13-14 are not published as of this commit.
+Edits 13-14 were published to gomicro.ai on 31 December 2026 (UTC).
 
 The edited page scripts are copied to `assets/routes-20261231h.js` (homepage) and
 `assets/technology-20261231b.js`, and mapped in `index.html` and
