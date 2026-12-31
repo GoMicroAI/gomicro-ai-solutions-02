@@ -160,6 +160,19 @@ Edit 21 was published to gomicro.ai on 31 December 2026 (UTC).
 
 Edit 22 was published to gomicro.ai on 31 December 2026 (UTC).
 
+23. Solutions matched to the products each sector buys.
+   - Growers: the product links under Assess / Clean / Sort are white-outlined buttons (GoMicro Exceed, AI in a Box).
+   - Retail: new banner ("Quality you can trust, from farm to shelf") and three pictures with buttons:
+     sourcing at the farm (Exceed), QC at the distribution centre (Exceed), in the retail store (SpotCheck).
+     Benefits and closing section rewritten to cover both products.
+   - SpotCheck: "From receiving dock to shelf" moved here from the retail page.
+   - Exceed: custom apps now say 1 week to build, then 1 week to deploy.
+   - Solutions and Products overview pages adjusted to match.
+   - Scripts now `index-20261231g.js`, `solutions-20261231d.js`, `gomicro-exceed-20261231d.js`,
+     `gomicro-spotcheck-20261231d.js`.
+
+Edit 23 is not published as of this commit.
+
 Edited scripts have new `-20261231` names in `assets/`. `index-DMGFl1Go.js` and
 `SiteLayout-nl0drOYL.js` only forward to the new copies, and every page maps the old names to
 the new ones so that browsers with older scripts cached load the right version.
