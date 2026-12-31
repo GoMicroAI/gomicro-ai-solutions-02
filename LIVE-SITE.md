@@ -118,7 +118,7 @@ Edit 16 was published to gomicro.ai on 31 December 2026 (UTC).
    - Technology page: the "AI, without the AI team." line now covers growers, retailers and equipment
      manufacturers; its buttons use the product names.
 
-Edit 17 is not published as of this commit.
+Edit 17 was published to gomicro.ai on 31 December 2026 (UTC).
 
 Edited scripts have new `-20261231` names in `assets/`. `index-DMGFl1Go.js` and
 `SiteLayout-nl0drOYL.js` only forward to the new copies, and every page maps the old names to
