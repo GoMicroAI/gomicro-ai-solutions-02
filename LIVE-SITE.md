@@ -81,6 +81,12 @@ Edits 9-11 were published to gomicro.ai on 31 December 2026 (UTC).
 
 Edit 12 was published to gomicro.ai on 31 December 2026 (UTC).
 
-The edited page scripts are copied to `assets/routes-20261231g.js` (homepage) and
+13. Homepage headline: larger (font-size clamp(2.6rem,5.6vw,5rem)) with much more space
+   above (clamp(4rem,8.5vw,7.5rem)) and below it (clamp(3.5rem,6.5vw,6rem) to the cards). The
+   line under it is slightly larger and now ends "...for fresh produce."
+
+Edit 13 is not published as of this commit.
+
+The edited page scripts are copied to `assets/routes-20261231h.js` (homepage) and
 `assets/technology-20261230a.js`, and mapped in `index.html` and
 `technology/index.html` so that browsers with older scripts cached load the new ones.
