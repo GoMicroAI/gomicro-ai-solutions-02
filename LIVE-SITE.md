@@ -178,7 +178,10 @@ Edit 23 was published to gomicro.ai on 31 December 2026 (UTC).
    The retail card line now matches the retail page banner. The Products page is unchanged.
    Scripts now `index-20261231h.js`, `solutions-20261231e.js`.
 
-Edit 24 is not published as of this commit.
+25. AI in a Box: "Build and Tune Apps Yourself" is now "DIY App Build", with shorter text (imaging, single-button
+   QC, feedback on what needs improving). Script now `industrial-qc-20261231d.js`.
+
+Edits 24 and 25 are not published as of this commit.
 
 Edited scripts have new `-20261231` names in `assets/`. `index-DMGFl1Go.js` and
 `SiteLayout-nl0drOYL.js` only forward to the new copies, and every page maps the old names to
