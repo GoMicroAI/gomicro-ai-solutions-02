@@ -127,6 +127,18 @@ Edit 17 was published to gomicro.ai on 31 December 2026 (UTC).
 
 Edit 18 was published to gomicro.ai on 31 December 2026 (UTC).
 
+19. Evaluation panels and homepage.
+   - Homepage: the "Test it before you buy it" section and Mike Fielden's quote removed.
+   - Exceed: "Try Before You Buy" panel beside Current Applications; it replaces the older "You can
+     test it before you buy it" section. Mike Fielden's quote stays here and only here (also
+     removed from the growers page).
+   - SpotCheck: "Test AI on Your Own Produce" panel (paid evaluation) replaces "You can test it out".
+   - Solution pages: closing sections and buttons reworded to match these two offers.
+   - Scripts now `index-20261231c.js`, `routes-20261231k.js`, `solutions-20261231b.js`,
+     `gomicro-exceed-20261231b.js`, `gomicro-spotcheck-20261231b.js`.
+
+Edit 19 is not published as of this commit.
+
 Edited scripts have new `-20261231` names in `assets/`. `index-DMGFl1Go.js` and
 `SiteLayout-nl0drOYL.js` only forward to the new copies, and every page maps the old names to
 the new ones so that browsers with older scripts cached load the right version.
