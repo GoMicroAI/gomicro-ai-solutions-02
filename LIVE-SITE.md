@@ -139,6 +139,15 @@ Edit 18 was published to gomicro.ai on 31 December 2026 (UTC).
 
 Edit 19 was published to gomicro.ai on 31 December 2026 (UTC).
 
+20. Ready Applications.
+   - Exceed: "Current Applications" is now "Ready Applications", with a new part below it, "Custom
+     Apps, Built Rapidly" (1 week to build once we have the images, 2 weeks to deploy). Exceed only.
+   - SpotCheck: "Ready Applications" list of 15 kinds of produce to the left of the evaluation panel.
+     Fourteen new icons, `assets/produce-*-20261231.svg`, drawn to match the Exceed ones.
+   - Scripts now `index-20261231d.js`, `gomicro-exceed-20261231c.js`, `gomicro-spotcheck-20261231c.js`.
+
+Edit 20 is not published as of this commit.
+
 Edited scripts have new `-20261231` names in `assets/`. `index-DMGFl1Go.js` and
 `SiteLayout-nl0drOYL.js` only forward to the new copies, and every page maps the old names to
 the new ones so that browsers with older scripts cached load the right version.
