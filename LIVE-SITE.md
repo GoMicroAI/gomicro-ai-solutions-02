@@ -173,6 +173,13 @@ Edit 22 was published to gomicro.ai on 31 December 2026 (UTC).
 
 Edit 23 was published to gomicro.ai on 31 December 2026 (UTC).
 
+24. Solutions overview page (`/solutions`): the three card pictures are now faded grey photos with a green
+   progress statement on top (growers already using it; US supermarket beta trials; foreign-body detection).
+   The retail card line now matches the retail page banner. The Products page is unchanged.
+   Scripts now `index-20261231h.js`, `solutions-20261231e.js`.
+
+Edit 24 is not published as of this commit.
+
 Edited scripts have new `-20261231` names in `assets/`. `index-DMGFl1Go.js` and
 `SiteLayout-nl0drOYL.js` only forward to the new copies, and every page maps the old names to
 the new ones so that browsers with older scripts cached load the right version.
