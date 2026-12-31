@@ -66,7 +66,7 @@ Edits 7-8 were published to gomicro.ai on 30 December 2026.
    `assets/retail-inspection-20261231.webp`. These two are aligned to the
    top; the third stays centred.
 
-Edits 9-11 are not published as of this commit.
+Edits 9-11 were published to gomicro.ai on 31 December 2026 (UTC).
 
 The edited page scripts are copied to `assets/routes-20261230f.js` (homepage) and
 `assets/technology-20261230a.js`, and mapped in `index.html` and
