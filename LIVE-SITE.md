@@ -68,6 +68,20 @@ Edits 7-8 were published to gomicro.ai on 30 December 2026.
 
 Edits 9-11 were published to gomicro.ai on 31 December 2026 (UTC).
 
-The edited page scripts are copied to `assets/routes-20261230f.js` (homepage) and
+12. Homepage repositioned:
+   - Headline "Fewer rejections. Lower QC cost." (first sentence in the bright green
+     accent) with the line "Quality assessment, cleaning and shelf-life prediction for
+     fresh produce, from packhouse to retail."
+   - Card images are square at all sizes. Each card has a title above its button and
+     no caption below: "Stop rejections before they ship", "Know how many days are
+     left", "Build quality control into your machines". Buttons are unchanged.
+   - New light "Proven in the Field" section between the cards and The GoMicro
+     Difference: 24 organisations, 8 countries, 15 commodities, 1 day shelf-life
+     accuracy; the first sentence of the PM Fresh testimonial; and "Test it before you
+     buy it" with an "Ask About a 15-Day Trial" button to /contact.
+
+Edit 12 is not published as of this commit.
+
+The edited page scripts are copied to `assets/routes-20261231g.js` (homepage) and
 `assets/technology-20261230a.js`, and mapped in `index.html` and
 `technology/index.html` so that browsers with older scripts cached load the new ones.
