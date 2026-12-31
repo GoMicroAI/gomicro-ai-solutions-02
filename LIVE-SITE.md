@@ -103,6 +103,23 @@ Edit 15 was published to gomicro.ai on 31 December 2026 (UTC).
 
 Edit 16 was published to gomicro.ai on 31 December 2026 (UTC).
 
-The edited page scripts are copied to `assets/routes-20261231i.js` (homepage) and
-`assets/technology-20261231c.js`, and mapped in `index.html` and
-`technology/index.html` so that browsers with older scripts cached load the new ones.
+17. Solutions and Products separated.
+   - Header, phone menu and footer: "Solutions" (Growers & Packhouses, Retail & Distribution Centres,
+     Equipment Manufacturers) and "Products" (GoMicro Exceed, GoMicro SpotCheck, AI in a Box).
+     The full menu shows from 960px wide; below that the phone menu is used.
+   - New pages: /solutions, /solutions/growers-packhouses, /solutions/retail-distribution,
+     /solutions/equipment-manufacturers and /products (all in `assets/solutions-20261231a.js`).
+   - Product addresses are unchanged (/gomicro-exceed, /gomicro-spotcheck, /industrial-qc).
+     "Industrial QC" is now called "AI in a Box".
+   - Moved: SpotCheck's ripening, distribution and retail uses to the retail page; the savings
+     calculator link on Exceed to the growers page; "AI, without the AI team" and the reasons
+     partners choose GoMicro to the equipment page. Each product page links to its solution page.
+   - Homepage cards link to the three solution pages. "Clearing" is now "Cleaning".
+   - Technology page: the "AI, without the AI team." line now covers growers, retailers and equipment
+     manufacturers; its buttons use the product names.
+
+Edit 17 is not published as of this commit.
+
+Edited scripts have new `-20261231` names in `assets/`. `index-DMGFl1Go.js` and
+`SiteLayout-nl0drOYL.js` only forward to the new copies, and every page maps the old names to
+the new ones so that browsers with older scripts cached load the right version.
