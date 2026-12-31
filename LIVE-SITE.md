@@ -85,8 +85,12 @@ Edit 12 was published to gomicro.ai on 31 December 2026 (UTC).
    above (clamp(4rem,8.5vw,7.5rem)) and below it (clamp(3.5rem,6.5vw,6rem) to the cards). The
    line under it is slightly larger and now ends "...for fresh produce."
 
-Edit 13 is not published as of this commit.
+14. Technology page: new light section after "AI & Data", headed "High-Speed QC at Industrial Speeds",
+   with the high-speed unit photo from the Industrial QC page, a short paragraph and an
+   "Explore Industrial QC" button to /industrial-qc.
+
+Edits 13-14 are not published as of this commit.
 
 The edited page scripts are copied to `assets/routes-20261231h.js` (homepage) and
-`assets/technology-20261230a.js`, and mapped in `index.html` and
+`assets/technology-20261231b.js`, and mapped in `index.html` and
 `technology/index.html` so that browsers with older scripts cached load the new ones.
