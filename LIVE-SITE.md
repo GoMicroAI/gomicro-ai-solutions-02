@@ -181,7 +181,7 @@ Edit 23 was published to gomicro.ai on 31 December 2026 (UTC).
 25. AI in a Box: "Build and Tune Apps Yourself" is now "DIY App Build", with shorter text (imaging, single-button
    QC, feedback on what needs improving). Script now `industrial-qc-20261231d.js`.
 
-Edits 24 and 25 are not published as of this commit.
+Edits 24 and 25 were published to gomicro.ai on 31 December 2026 (UTC).
 
 Edited scripts have new `-20261231` names in `assets/`. `index-DMGFl1Go.js` and
 `SiteLayout-nl0drOYL.js` only forward to the new copies, and every page maps the old names to
