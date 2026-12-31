@@ -91,6 +91,13 @@ Edit 12 was published to gomicro.ai on 31 December 2026 (UTC).
 
 Edits 13-14 were published to gomicro.ai on 31 December 2026 (UTC).
 
+15. Technology page: "We Let You Define Your Own Standards" and its four ticked points
+   replaced by "AI, without the AI team.", with the line "An equipment manufacturer can now introduce sophisticated AI capabilities without having to invest in:"
+   and five points marked with a cross: Computer vision and AI engineers; Training data generation; Imaging technology development; Model training infrastructure; Ongoing AI model refinement.
+   The spinach detection photo beside it is unchanged.
+
+Edit 15 is not published as of this commit.
+
 The edited page scripts are copied to `assets/routes-20261231h.js` (homepage) and
-`assets/technology-20261231b.js`, and mapped in `index.html` and
+`assets/technology-20261231c.js`, and mapped in `index.html` and
 `technology/index.html` so that browsers with older scripts cached load the new ones.
