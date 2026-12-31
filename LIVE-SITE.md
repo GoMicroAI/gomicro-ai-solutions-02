@@ -98,6 +98,11 @@ Edits 13-14 were published to gomicro.ai on 31 December 2026 (UTC).
 
 Edit 15 was published to gomicro.ai on 31 December 2026 (UTC).
 
-The edited page scripts are copied to `assets/routes-20261231h.js` (homepage) and
+16. Homepage: full-width 1px grey line (#6b7280) between the headline block and the three
+   photos, with more space above it (clamp(4rem,8.5vw,7.5rem)) and below it (clamp(3.5rem,6vw,5.5rem)).
+
+Edit 16 is not published as of this commit.
+
+The edited page scripts are copied to `assets/routes-20261231i.js` (homepage) and
 `assets/technology-20261231c.js`, and mapped in `index.html` and
 `technology/index.html` so that browsers with older scripts cached load the new ones.
