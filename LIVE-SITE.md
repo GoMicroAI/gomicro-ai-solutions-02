@@ -171,7 +171,7 @@ Edit 22 was published to gomicro.ai on 31 December 2026 (UTC).
    - Scripts now `index-20261231g.js`, `solutions-20261231d.js`, `gomicro-exceed-20261231d.js`,
      `gomicro-spotcheck-20261231d.js`.
 
-Edit 23 is not published as of this commit.
+Edit 23 was published to gomicro.ai on 31 December 2026 (UTC).
 
 Edited scripts have new `-20261231` names in `assets/`. `index-DMGFl1Go.js` and
 `SiteLayout-nl0drOYL.js` only forward to the new copies, and every page maps the old names to
