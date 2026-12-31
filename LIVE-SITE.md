@@ -158,7 +158,7 @@ Edit 21 was published to gomicro.ai on 31 December 2026 (UTC).
    models economical to build and quick to deploy." Scripts now `index-20261231f.js` and
    `industrial-qc-20261231c.js`.
 
-Edit 22 is not published as of this commit.
+Edit 22 was published to gomicro.ai on 31 December 2026 (UTC).
 
 Edited scripts have new `-20261231` names in `assets/`. `index-DMGFl1Go.js` and
 `SiteLayout-nl0drOYL.js` only forward to the new copies, and every page maps the old names to
