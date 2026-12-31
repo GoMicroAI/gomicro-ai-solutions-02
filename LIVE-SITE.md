@@ -56,8 +56,12 @@ Edits 7-8 were published to gomicro.ai on 30 December 2026.
    Growers & Packhouses / "Assess. Clean. Sort."; Retail & Distribution Centres /
    "Quality and shelf life."; Equipment Manufacturers / "AI in a Box." Images,
    links and button style are unchanged.
+10. Homepage: the top banner ("Reduce | QC Cost, Rejections", its photo and its
+   Quality Control and Shelf Life buttons) is removed. The section in edit 9 is now
+   the top of the page: its heading is the h1 (font-size clamp(2rem,4.4vw,3.5rem)), the grey
+   line above it is gone, and its images load eagerly.
 
-Edit 9 is not published as of this commit.
+Edits 9-10 are not published as of this commit.
 
 The edited page scripts are copied to `assets/routes-20261230f.js` (homepage) and
 `assets/technology-20261230a.js`, and mapped in `index.html` and
