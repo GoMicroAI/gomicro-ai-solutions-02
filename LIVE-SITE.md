@@ -154,6 +154,12 @@ Edit 20 was published to gomicro.ai on 31 December 2026 (UTC).
 
 Edit 21 was published to gomicro.ai on 31 December 2026 (UTC).
 
+22. AI in a Box: "Three things make GoMicro models cheap to build..." is now "Four things make GoMicro
+   models economical to build and quick to deploy." Scripts now `index-20261231f.js` and
+   `industrial-qc-20261231c.js`.
+
+Edit 22 is not published as of this commit.
+
 Edited scripts have new `-20261231` names in `assets/`. `index-DMGFl1Go.js` and
 `SiteLayout-nl0drOYL.js` only forward to the new copies, and every page maps the old names to
 the new ones so that browsers with older scripts cached load the right version.
