@@ -120,6 +120,13 @@ Edit 16 was published to gomicro.ai on 31 December 2026 (UTC).
 
 Edit 17 was published to gomicro.ai on 31 December 2026 (UTC).
 
+18. Menus: "All Solutions" and "All Products" removed. Clicking "Solutions" or "Products" opens
+   that page; hovering (or the small arrow, for touch and keyboard) opens the list. In the phone
+   menu the two headings are links. The shared scripts are now `index-20261231b.js` and
+   `SiteLayout-20261231b.js`.
+
+Edit 18 is not published as of this commit.
+
 Edited scripts have new `-20261231` names in `assets/`. `index-DMGFl1Go.js` and
 `SiteLayout-nl0drOYL.js` only forward to the new copies, and every page maps the old names to
 the new ones so that browsers with older scripts cached load the right version.
