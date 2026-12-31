@@ -96,7 +96,7 @@ Edits 13-14 were published to gomicro.ai on 31 December 2026 (UTC).
    and five points marked with a cross: Computer vision and AI engineers; Training data generation; Imaging technology development; Model training infrastructure; Ongoing AI model refinement.
    The spinach detection photo beside it is unchanged.
 
-Edit 15 is not published as of this commit.
+Edit 15 was published to gomicro.ai on 31 December 2026 (UTC).
 
 The edited page scripts are copied to `assets/routes-20261231h.js` (homepage) and
 `assets/technology-20261231c.js`, and mapped in `index.html` and
