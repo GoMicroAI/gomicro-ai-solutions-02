@@ -60,8 +60,13 @@ Edits 7-8 were published to gomicro.ai on 30 December 2026.
    Quality Control and Shelf Life buttons) is removed. The section in edit 9 is now
    the top of the page: its heading is the h1 (font-size clamp(2rem,4.4vw,3.5rem)), the grey
    line above it is gone, and its images load eagerly.
+11. Homepage: the headline is now "Find Your Fresh Produce Quality Solution". The
+   Growers & Packhouses card uses `assets/growers-packhouse-20261231.webp` (a crop of
+   the old banner photo) and the Retail & Distribution Centres card uses
+   `assets/retail-inspection-20261231.webp`. These two are aligned to the
+   top; the third stays centred.
 
-Edits 9-10 are not published as of this commit.
+Edits 9-11 are not published as of this commit.
 
 The edited page scripts are copied to `assets/routes-20261230f.js` (homepage) and
 `assets/technology-20261230a.js`, and mapped in `index.html` and
